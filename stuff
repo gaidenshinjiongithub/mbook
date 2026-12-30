@@ -9,7 +9,7 @@ Corpus, books, research papers, state/review articles in these domains:
 - Active Directory (AD) & Enterprise Identity: Kerberoasting, credential dumping, lateral movement, privilege escalation, and identity provider attacks (Entra ID / Okta)—essential for corporate red teaming.
 - Cloud Security: Misconfigured IAM roles, S3 buckets, serverless functions, container/Kubernetes breakouts, and CI/CD pipeline exploitation across AWS, Azure, and GCP.
 - Host & Endpoint Post-Exploitation: Windows and Linux privilege escalation, persistence mechanisms, EDR evasion, and custom implant/malware development (which ties back to your earlier question).
-
+- Autonomous Physical Penetration
 • Wireless & RF: Wi-Fi cracking (WPA2/WPA3 Enterprise), rogue access points (Evil Twin), Bluetooth/BLE, and RFID/NFC cloning (which bridges directly into your Physical Pentesting category).
 • Thick Client & Desktop Applications: Reverse engineering binaries, memory manipulation, and intercepting non-HTTP traffic from locally installed software.
 • Hardware, IoT & Embedded Systems: UART/JTAG debugging, firmware extraction and reverse engineering, and attacking Operational Technology (OT) / ICS systems.
